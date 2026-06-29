@@ -20,7 +20,7 @@
     "@hub/policy-service": "*",
     "@hub/shared-types": "*",
     "fastify": "^5.3.2",
-    "js-yaml": "^4.1.0",
+    "js-yaml": "^4.3.0",
     "zod": "^3.24.2"
   },
   "devDependencies": {

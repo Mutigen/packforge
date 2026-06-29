@@ -47,7 +47,7 @@
     "@opentelemetry/sdk-node": "^0.214.0",
     "fastify": "^5.3.2",
     "jose": "^5.10.0",
-    "js-yaml": "^4.1.0",
+    "js-yaml": "^4.3.0",
     "lru-cache": "^11.1.0",
     "pino": "^9.6.0",
     "undici": "^7.4.0",

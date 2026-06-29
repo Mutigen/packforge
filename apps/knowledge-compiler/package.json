@@ -14,7 +14,7 @@
   "dependencies": {
     "@hub/pack-validator": "*",
     "@hub/shared-types": "*",
-    "js-yaml": "^4.1.0",
+    "js-yaml": "^4.3.0",
     "pino": "^9.6.0",
     "zod": "^3.24.2"
   },
