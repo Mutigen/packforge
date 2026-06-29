@@ -13,7 +13,7 @@
   "dependencies": {
     "@hub/shared-types": "*",
     "zod": "^3.24.2",
-    "js-yaml": "^4.1.0"
+    "js-yaml": "^4.3.0"
   },
   "devDependencies": {
     "typescript": "^5.8.3",
